@@ -68,7 +68,7 @@ const HeaderSlider = () => {
               <div className="wrapper">
                 <div className="flex flex-col-reverse items-center justify-between rounded-xl bg-[#E6E9F2] px-5 py-8 max-md:h-[475px] md:flex-row md:px-14">
                   <div className="mt-10 max-w-xl md:mt-0 md:pl-8">
-                    <p className="pb-1 text-primary md:text-base">
+                    <p className="pb-1 text-primary-text font-medium md:text-base">
                       {slide.offer}
                     </p>
                     <HeadingTag className={headingClass}>
@@ -102,6 +102,8 @@ const HeaderSlider = () => {
                       width={300}
                       height={300}
                       priority={index === 0}
+                      fetchPriority={index === 0 ? "high" : "auto"}
+                      loading={index === 0 ? "eager" : "lazy"}
                       sizes="(max-width: 768px) 192px, 288px"
                       className="max-h-full max-w-full object-contain"
                     />

@@ -39,7 +39,7 @@ const Navbar = ({ isAdmin = false }: NavbarProps) => {
         onClick={() => router.push("/admin")}
         className={`text-xs rounded-full hover:bg-accent/10  ${
           pathname.startsWith("/admin")
-            ? "!text-primary border !border-primary"
+            ? "!text-primary-text border !border-primary"
             : ""
         }`}
       >
@@ -58,8 +58,10 @@ const Navbar = ({ isAdmin = false }: NavbarProps) => {
             key={link.href}
             href={link.href}
             aria-current={isActive(link.href) ? "page" : undefined}
-            className={`hover:text-primary transition ${
-              isActive(link.href) ? "text-primary" : "text-accent"
+            className={`hover:text-primary-text transition ${
+              isActive(link.href)
+                ? "text-primary-text font-medium"
+                : "text-accent"
             }`}
           >
             {link.title}

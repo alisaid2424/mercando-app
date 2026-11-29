@@ -145,10 +145,9 @@ const Product = async ({ params }: PageProps) => {
 
         <Link
           href={Pages.SHOP}
-          aria-label="See more products in shop"
-          className="mb-16 px-12 py-2.5 border border-gray-700 rounded text-gray-700 hover:border-primary hover:text-primary  transition-all duration-300"
+          className="mb-16 px-12 py-2.5 border border-gray-700 rounded text-gray-700 hover:border-primary hover:text-primary-text transition-all duration-300"
         >
-          See More
+          View all products
         </Link>
       </section>
     </div>

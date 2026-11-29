@@ -41,10 +41,9 @@ const BestSellers = async () => {
 
           <Link
             href={Pages.SHOP}
-            aria-label="See more popular products"
-            className="px-12 py-2.5 border border-gray-700 rounded text-gray-700 hover:border-primary hover:text-primary transition-all duration-300"
+            className="px-12 py-2.5 border border-gray-700 rounded text-gray-700 hover:border-primary hover:text-primary-text transition-all duration-300"
           >
-            See More
+            View all products
           </Link>
         </>
       ) : (

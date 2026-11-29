@@ -12,6 +12,7 @@
     --popover-foreground: 222.2 84% 4.9%;
     --primary: 21, 90%, 49%;
     --primary-foreground: 222.2 84% 4.9%;
+    --primary-text: 21 90% 39%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
@@ -42,6 +43,7 @@
 
     --primary: 21, 90%, 48%;
     --primary-foreground: 222.2 47.4% 11.2%;
+    --primary-text: 21 90% 55%;
 
     --accent: 220 9% 46%;
     --accent-foreground: 222.2 84% 4.9%;

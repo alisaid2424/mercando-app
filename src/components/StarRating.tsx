@@ -27,18 +27,26 @@ const StarRating = ({
 
   return (
     <div className="flex items-center gap-3 flex-wrap">
-      <div className="flex items-center">
-        {Array.from({ length: maxRating }).map((_, i) => (
-          <Star
-            key={i}
-            onRating={() => handleClick(i + 1)}
-            haverIn={() => setTempRating(i + 1)}
-            haverOut={() => setTempRating(0)}
-            fill={tempRating ? tempRating >= i + 1 : rating >= i + 1}
-            color={color}
-            size={size}
-          />
-        ))}
+      <div
+        className="flex items-center"
+        role="group"
+        aria-label="Product rating"
+      >
+        {Array.from({ length: maxRating }).map((_, i) => {
+          const starValue = i + 1;
+          return (
+            <Star
+              key={i}
+              onRating={() => handleClick(starValue)}
+              haverIn={() => setTempRating(starValue)}
+              haverOut={() => setTempRating(0)}
+              fill={tempRating ? tempRating >= starValue : rating >= starValue}
+              color={color}
+              size={size}
+              label={`Rate ${starValue} out of ${maxRating} stars`}
+            />
+          );
+        })}
       </div>
       <p
         className="m-0 leading-none"
