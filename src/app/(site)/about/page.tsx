@@ -11,9 +11,9 @@ const AboutPage = () => {
   return (
     <section
       aria-labelledby="about-heading"
-      className="wrapper py-6 lg:py-12 min-h-0"
+      className="wrapper flex min-h-[calc(100vh-60px)] items-start lg:items-center py-6 lg:py-12"
     >
-      <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
+      <div className="grid w-full gap-8 lg:grid-cols-2 lg:gap-12">
         <div className="flex flex-col items-center justify-center lg:flex-row lg:justify-between">
           <div className="relative h-[500px] w-full max-w-[600px] overflow-hidden rounded-lg bg-gray-100 shadow-lg max-lg:hidden">
             <Image
@@ -29,7 +29,7 @@ const AboutPage = () => {
         </div>
 
         <div className="text-start md:pt-8">
-          <p className="font-bold text-primary">Who we are</p>
+          <p className="font-bold text-primary-text">Who we are</p>
 
           <h1
             id="about-heading"

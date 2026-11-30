@@ -11,7 +11,7 @@ const ContactPage = () => {
   return (
     <section
       aria-labelledby="contact-heading"
-      className="wrapper flex flex-col gap-5 py-8 text-gray-600 lg:flex-row min-h-0"
+      className="wrapper flex min-h-[calc(100vh-60px)] flex-col gap-5 py-8 text-gray-600 lg:flex-row lg:items-stretch"
     >
       <div className="relative flex items-end justify-start overflow-hidden rounded-lg bg-gray-300 p-8 max-lg:order-2 max-lg:min-h-[500px] md:flex-1">
         <iframe
