@@ -44,7 +44,7 @@ const ProductCard = ({ product, isFavorite = false }: ProductCardProps) => {
       <StarRateing
         maxRating={7}
         color="#F97316"
-        size={16}
+        size={14}
         onRate={product.rate}
       />
 

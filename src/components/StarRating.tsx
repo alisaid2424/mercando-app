@@ -26,9 +26,9 @@ const StarRating = ({
   };
 
   return (
-    <div className="flex items-center gap-3 flex-wrap">
+    <div className="flex items-center gap-2 flex-wrap">
       <div
-        className="flex items-center"
+        className="flex items-center -space-x-1.5"
         role="group"
         aria-label="Product rating"
       >

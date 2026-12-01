@@ -67,7 +67,7 @@ const Product = async ({ params }: PageProps) => {
             <StarRateing
               maxRating={7}
               color={"#F97316"}
-              size={18}
+              size={16}
               onRate={productData.rate}
             />
           </div>
