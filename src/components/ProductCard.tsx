@@ -41,12 +41,7 @@ const ProductCard = ({ product, isFavorite = false }: ProductCardProps) => {
         {product.description}
       </p>
 
-      <StarRateing
-        maxRating={7}
-        color="#F97316"
-        size={16}
-        onRate={product.rate}
-      />
+      <StarRateing color="#F97316" size={16} onRate={product.rate} />
 
       <AddToFavoriteButton productId={product.id} isFavorite={isFavorite} />
 

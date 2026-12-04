@@ -65,7 +65,6 @@ const Product = async ({ params }: PageProps) => {
 
           <div aria-label={`Rated ${productData.rate} out of 7`}>
             <StarRateing
-              maxRating={7}
               color={"#F97316"}
               size={18}
               onRate={productData.rate}

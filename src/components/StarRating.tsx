@@ -12,7 +12,7 @@ interface StarRatingProps {
 }
 
 const StarRating = ({
-  maxRating = 5,
+  maxRating = 6,
   color = "#fcc419",
   size = 48,
   message = [],
@@ -28,7 +28,7 @@ const StarRating = ({
   return (
     <div className="flex items-center gap-2 flex-wrap">
       <div
-        className="flex items-center -space-x-0.5"
+        className="flex items-center"
         role="group"
         aria-label="Product rating"
       >
